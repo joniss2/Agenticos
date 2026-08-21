@@ -30,7 +30,7 @@ There are no test suites — quality is enforced by `npm run check` (lint + type
 
 ## Project Structure
 
-```
+```text
 src/
   app/
     layout.tsx         # Root layout (Inter font, metadata)
